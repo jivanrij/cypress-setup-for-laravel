@@ -1,6 +1,6 @@
-# Perfect [[Cypress]] Setup
+# Perfect Cypress Setup
 
-This is a [[prompt]] that describes the ultimate (IMHO) Cypress system setup when working with Laravel.
+This is a prompt that describes the ultimate (IMHO) Cypress system setup when working with Laravel. AI tools like Claude Code can use this to setup the system.
 
 ## Test Philosophy
 
